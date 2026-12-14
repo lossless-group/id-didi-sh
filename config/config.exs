@@ -85,7 +85,8 @@ config :id_didi_sh, :identity,
   # audiences a client may ask for (RFC 8707); add each new connector here.
   oauth_resources: [
     %{uri: "https://memopop.didi.sh", name: "MemoPop"},
-    %{uri: "https://mcp.kay-os.lol", name: "kay-os"}
+    %{uri: "https://mcp.kay-os.lol", name: "kay-os"},
+    %{uri: "https://homebase.lossless-group.workers.dev", name: "Homebase"}
   ],
   # https redirect URIs a client may register, exact match. Loopback
   # (localhost / 127.0.0.1, any port) is always allowed for Claude Code.
